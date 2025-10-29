@@ -1,1 +1,6 @@
 /* Index.html Style Sheet*/
+
+table, td, th{
+    border: solid 2px black;
+    border-collapse: collapse;
+}
